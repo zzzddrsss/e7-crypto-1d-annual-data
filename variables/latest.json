@@ -1,0 +1,61 @@
+{
+ "schema": "mainstream_v2_annual_variables_pointer_v1",
+ "market": "crypto_1d",
+ "calc_version": 1,
+ "rule_version": "annual_base_v1",
+ "rule_fingerprint": "02d73b74e01d",
+ "spec_id": "f9af2edc6564",
+ "base_policy_id": "ca085682",
+ "sha256": "466e6aead0a57461a513044f2cf7e7873b24ca83ad38fe8d5c58fe40b205d0e8",
+ "content_sha256": "9fb3ca5e910e63674d504d1dcb571cd5f85f5d86ae96c3bcc36163fd1bc47fc9",
+ "bytes": 15978,
+ "file": "variables/annual_base_v1/02d73b74e01d/annual_variables.json",
+ "root_file": "annual_variables.json",
+ "generated_at": "2025-12-29T00:00:00+00:00",
+ "year_bases": {
+  "2021": 54,
+  "2022": 50,
+  "2023": 10,
+  "2024": 10,
+  "2025": 15,
+  "2026": 34
+ },
+ "policy": {
+  "schema": "mainstream_v2_annual_base_v1",
+  "rule_version": "annual_base_v1",
+  "method": "candidate_quantile",
+  "candidate_percentile": 20,
+  "candidate_window": 1,
+  "quantile": 0.2,
+  "window": 3,
+  "stat": "median",
+  "cycle_mode": "feature",
+  "cycle_window": 4,
+  "cycle_blend_weight": 0.5,
+  "floor": 10,
+  "cap": 100,
+  "min_history_years": 2,
+  "fallback_min_closed": 30,
+  "ridge_lambda": 1.0,
+  "min_stratum_years": 2,
+  "calibration_clip": [
+   0.5,
+   2.0
+  ]
+ },
+ "published_at": "2026-12-25T00:00:00Z",
+ "provenance": {
+  "development_exposed": true,
+  "research_only": true,
+  "accepted": false,
+  "shadow_confirmed": false,
+  "api_whitelist": false,
+  "source": "crypto_1d_annual_base_report_data_v1",
+  "policy_name": "D3_cand_p20_feature"
+ },
+ "development_exposed": true,
+ "research_only": true,
+ "accepted": false,
+ "shadow_confirmed": false,
+ "api_whitelist": false
+}

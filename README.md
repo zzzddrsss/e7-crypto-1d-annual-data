@@ -1,0 +1,25 @@
+# crypto-1d-annual-data
+
+crypto_1d 年度基底与每日增量的**只读研究产物**（对齐 E4 `e4-market47-data` 组织方式）。
+本仓只放聚合后的研究产物，不含代码、基底原始行情或模型权重。
+
+- `latest.json`：当日指针（`as_of` / `file` / `bytes` / `sha256` / `spec_id` /
+  `base_policy_id` / `calc_version` / `rule_fingerprint` / `variables_sha256`）
+- `daily/<YYYYMMDD>.json`：当日年度基底产物（逐标的 `LONG/SHORT/FLAT` 与年度基底、周期状态）
+- `manifest.json`：近 120 天日产物索引（含 sha256），用于版本核对与回溯
+- `annual_variables.json`：当前年度变量（根路径，供 runner `git fetch` 默认读取）
+- `variables/latest.json`：年度变量指针（`rule_fingerprint` / `content_sha256` /
+  `year_bases` / `policy`）
+- `variables/manifest.json`：年度变量历史版本索引
+- `variables/annual_base_v1/<rule_fingerprint>/annual_variables.json`：版本化年度变量产物
+
+## 消费与缓存失效
+
+- 端上读取顺序：本机 data root → `raw.githubusercontent.com` → `cdn.jsdelivr.net`
+  → `gcore.jsdelivr.net` → 本地缓存回退（实现见 `webui/core/crypto_1d_annual_client.py`）。
+- 任一指纹（`spec_id` / `base_policy_id` / `calc_version` / `variables_sha256` /
+  `rule_fingerprint` / `as_of`）不一致即拒绝该候选并令缓存失效。
+- 产物 `as_of` 相对当前 UTC 日期滞后 > 1 天 → 判为 `stale`：仍可展示最近可读产物，
+  但 `usable_for_signal=false`，不出新信号。
+- 证据口径：**development_exposed / research_only / accepted=false**；
+  不宣称统计显著、不自动下单、不构成投资建议。

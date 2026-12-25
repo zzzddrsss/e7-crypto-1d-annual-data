@@ -1,0 +1,31 @@
+{
+ "schema": "mainstream_v2_annual_variables_manifest_v1",
+ "market": "crypto_1d",
+ "latest": "02d73b74e01d",
+ "updated_at": "2026-12-25T00:00:00Z",
+ "versions": [
+  {
+   "rule_fingerprint": "02d73b74e01d",
+   "calc_version": 1,
+   "file": "variables/annual_base_v1/02d73b74e01d/annual_variables.json",
+   "sha256": "466e6aead0a57461a513044f2cf7e7873b24ca83ad38fe8d5c58fe40b205d0e8",
+   "content_sha256": "9fb3ca5e910e63674d504d1dcb571cd5f85f5d86ae96c3bcc36163fd1bc47fc9",
+   "bytes": 15978,
+   "year_bases": {
+    "2021": 54,
+    "2022": 50,
+    "2023": 10,
+    "2024": 10,
+    "2025": 15,
+    "2026": 34
+   },
+   "generated_at": "2025-12-29T00:00:00+00:00",
+   "published_at": "2026-12-25T00:00:00Z"
+  }
+ ],
+ "development_exposed": true,
+ "research_only": true,
+ "accepted": false,
+ "shadow_confirmed": false,
+ "api_whitelist": false
+}
