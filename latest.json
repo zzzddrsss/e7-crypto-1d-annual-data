@@ -4,6 +4,8 @@
  "engine": "E7",
  "engine_version": "e7_annual_v1",
  "as_of": "2026-12-25",
+ "data_cutoff": "2026-12-26T00:00:00Z",
+ "next_update_at": "2026-12-27T00:30:00Z",
  "spec_id": "f9af2edc6564",
  "base_policy_id": "ca085682",
  "calc_version": 1,
@@ -13,9 +15,9 @@
  "n_symbols": 10,
  "n_actions": 0,
  "file": "daily/20261225.json",
- "bytes": 46918,
- "sha256": "06cd604da6ea559337c2c4e79f3a1fdaebb734013301475e7696189399aa64fb",
- "published_at": "2026-12-26T03:58:51.615811+00:00",
+ "bytes": 86305,
+ "sha256": "d99219cd8a925024497c6a8e36ad17feab6e095b451444a76103a9a8b5246b50",
+ "published_at": "2026-12-26T10:26:57.102451+00:00",
  "development_exposed": true,
  "research_only": true,
  "accepted": false,
@@ -141,6 +143,66 @@
    "note": "冻结基底为开发期暴露研究口径；不宣称统计显著、不自动下单"
   }
  },
+ "eligibility": {
+  "2_-1": {
+   "eligible": true,
+   "reasons": [],
+   "conservative_score": 42.613613286991,
+   "n_closed": 76,
+   "n_symbols": 9,
+   "base_min_closed": 34
+  },
+  "2_1": {
+   "eligible": false,
+   "reasons": [
+    "conservative_ci_lower_not_strictly_positive"
+   ],
+   "conservative_score": -153.09734253974995,
+   "n_closed": 143,
+   "n_symbols": 10,
+   "base_min_closed": 34
+  },
+  "4_-1": {
+   "eligible": false,
+   "reasons": [
+    "conservative_ci_lower_not_strictly_positive"
+   ],
+   "conservative_score": -193.8616695935079,
+   "n_closed": 37,
+   "n_symbols": 8,
+   "base_min_closed": 34
+  },
+  "4_1": {
+   "eligible": false,
+   "reasons": [
+    "conservative_ci_lower_not_strictly_positive"
+   ],
+   "conservative_score": -219.20251062279632,
+   "n_closed": 133,
+   "n_symbols": 10,
+   "base_min_closed": 34
+  },
+  "6_-1": {
+   "eligible": false,
+   "reasons": [
+    "conservative_ci_lower_not_strictly_positive"
+   ],
+   "conservative_score": -210.21616680517238,
+   "n_closed": 40,
+   "n_symbols": 8,
+   "base_min_closed": 34
+  },
+  "6_1": {
+   "eligible": false,
+   "reasons": [
+    "conservative_ci_lower_not_strictly_positive"
+   ],
+   "conservative_score": -231.79701783408044,
+   "n_closed": 124,
+   "n_symbols": 10,
+   "base_min_closed": 34
+  }
+ },
  "e7": {
   "engine": "E7",
   "evidence": "development_exposed / research_only / accepted=false",
@@ -214,5 +276,11 @@
   "label": "E7 加密 1D",
   "latest_exit_bars": 6,
   "version": "e7_annual_v1"
- }
+ },
+ "dimensions_schema": "crypto_1d_market_v2",
+ "caliber": {
+  "fingerprint": "231709f5885b3309",
+  "version": "c1"
+ },
+ "pool_reference_snapshot_fp": "85ef237f3ae819155152736a05dc7972becaea7671220ef605d6a9c07b1534ba"
 }
