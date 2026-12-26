@@ -12,6 +12,10 @@ E7（加密 1D，`market=crypto_1d`）年度基底与每日增量的**只读研�
   `data_cutoff` / `next_update_at` / `e7` 元信息、逐标的 `LONG/SHORT/FLAT`、
   年度基底、周期状态与离场口径）
 - `manifest.json`：近 120 天日产物索引（含 sha256），用于版本核对与回溯
+- `daily/<YYYYMMDD>.json` 的 `dimensions` 块（维度契约 `crypto_1d_market_v2`）：
+  `cs`（逐标的横截面维）/ `market`（E4 风格标量维）/ `own_ref`（逐标的自特征，
+  `is_feature=true`）/ `caliber`（口径指纹，供端上白名单）；`rows[].action/side/H`
+  仅为参照（`decision_is_reference=true`），结论由端上按口径自算
 - `annual_variables.json`：当前年度变量（根路径，供 runner `git fetch` 默认读取）
 - `variables/latest.json`：年度变量指针（`rule_fingerprint` / `content_sha256` /
   `year_bases` / `policy`）
