@@ -2,7 +2,7 @@
  "schema": "crypto_1d_annual_data_manifest_v1",
  "market": "crypto_1d",
  "latest": "2026-12-25",
- "updated_at": "2026-12-26T02:07:23Z",
+ "updated_at": "2026-12-26T02:23:48Z",
  "keep_days": 120,
  "days": [
   {
@@ -29,8 +29,8 @@
    "engine": "E7",
    "engine_version": "e7_annual_v1",
    "file": "daily/20261225.json",
-   "bytes": 46873,
-   "sha256": "03affc030d46a9ec49c2860e3d2509f52e5fa5e665a82f06284029ccd1fe41ba",
+   "bytes": 46868,
+   "sha256": "157bc944ed5eb17a7eb2583b68e4e3c1ca98db4f1c102597d28cf383a639024b",
    "spec_id": "f9af2edc6564",
    "base_policy_id": "ca085682",
    "calc_version": 1,
@@ -41,7 +41,7 @@
    "year_base_barrier": "WIDE_TP",
    "n_symbols": 10,
    "n_actions": 0,
-   "published_at": "2026-12-26T02:07:23Z",
+   "published_at": "2026-12-26T02:23:48Z",
    "frozen_basis": {
     "schema": "e7_frozen_basis_binding_v1",
     "version": "v1",
