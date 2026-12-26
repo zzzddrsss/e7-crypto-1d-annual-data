@@ -2,15 +2,15 @@
  "schema": "mainstream_v2_annual_variables_manifest_v1",
  "market": "crypto_1d",
  "latest": "02d73b74e01d",
- "updated_at": "2026-12-25T00:00:00Z",
+ "updated_at": "2026-12-26T02:07:23Z",
  "versions": [
   {
    "rule_fingerprint": "02d73b74e01d",
    "calc_version": 1,
    "file": "variables/annual_base_v1/02d73b74e01d/annual_variables.json",
-   "sha256": "466e6aead0a57461a513044f2cf7e7873b24ca83ad38fe8d5c58fe40b205d0e8",
-   "content_sha256": "9fb3ca5e910e63674d504d1dcb571cd5f85f5d86ae96c3bcc36163fd1bc47fc9",
-   "bytes": 15978,
+   "sha256": "751c7499fa589a736c740c0e0579464fb40a226387e9b5ce7749e097630d5db0",
+   "content_sha256": "02d4dd4fcabb32b00c37131b175b6f6ae2e3f6ea967216395bf5aa21580199c9",
+   "bytes": 16222,
    "year_bases": {
     "2021": 54,
     "2022": 50,
@@ -20,7 +20,7 @@
     "2026": 34
    },
    "generated_at": "2025-12-29T00:00:00+00:00",
-   "published_at": "2026-12-25T00:00:00Z"
+   "published_at": "2026-12-26T02:07:23Z"
   }
  ],
  "development_exposed": true,

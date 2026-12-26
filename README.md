@@ -14,6 +14,9 @@ E7（加密 1D，`market=crypto_1d`）年度基底与每日增量的**只读研�
   `year_bases` / `policy`）
 - `variables/manifest.json`：年度变量历史版本索引
 - `variables/annual_base_v1/<rule_fingerprint>/annual_variables.json`：版本化年度变量产物
+- `frozen_base/latest.json` + `frozen_base/e7_frozen_basis_v1.json`：冻结基底指针与不可变清单
+  （年度变量门槛 54/50/10/10/15/34、2026 WIDE_TP 屏障与模型包哈希、4–6 根/最晚第 6 根/
+  5% 净口径硬止损；带 version + manifest_sha256 + file_sha256）
 
 ## 消费与缓存失效
 

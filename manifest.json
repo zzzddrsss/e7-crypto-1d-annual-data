@@ -2,7 +2,7 @@
  "schema": "crypto_1d_annual_data_manifest_v1",
  "market": "crypto_1d",
  "latest": "2026-12-25",
- "updated_at": "2026-12-26T01:05:15Z",
+ "updated_at": "2026-12-26T02:07:23Z",
  "keep_days": 120,
  "days": [
   {
@@ -29,19 +29,140 @@
    "engine": "E7",
    "engine_version": "e7_annual_v1",
    "file": "daily/20261225.json",
-   "bytes": 43526,
-   "sha256": "c5f923b6bc270189db9ab70b8dd1aa639eee844cdc7c1e5ef6abe9d171320aa1",
+   "bytes": 46873,
+   "sha256": "03affc030d46a9ec49c2860e3d2509f52e5fa5e665a82f06284029ccd1fe41ba",
    "spec_id": "f9af2edc6564",
    "base_policy_id": "ca085682",
    "calc_version": 1,
    "rule_fingerprint": "02d73b74e01d",
-   "variables_sha256": "9fb3ca5e910e63674d504d1dcb571cd5f85f5d86ae96c3bcc36163fd1bc47fc9",
-   "model_pack_sha256": "037b80b3eccf73aaf35aaabf2474d7d8c509e5c84c07e63345d3e2765ba8729d",
+   "variables_sha256": "02d4dd4fcabb32b00c37131b175b6f6ae2e3f6ea967216395bf5aa21580199c9",
+   "model_pack_sha256": "e3735a70cd0a8e7f8deddbfdc20e082b07d1d0865edd500b893ce2392dd82ff8",
    "year_base_min_closed": 34,
    "year_base_barrier": "WIDE_TP",
    "n_symbols": 10,
    "n_actions": 0,
-   "published_at": "2026-12-26T01:05:15Z"
+   "published_at": "2026-12-26T02:07:23Z",
+   "frozen_basis": {
+    "schema": "e7_frozen_basis_binding_v1",
+    "version": "v1",
+    "basis_id": "e7-frozen-2026-wide_tp-v1",
+    "manifest_sha256": "609af15e31637e54b4d9d1a11bdf71d4f51b99dcda5ba34424a8c1cc98addc55",
+    "manifest_file_sha256": "fc43e687047bab9b8f7ca9e5c214075e4cf73fcffd9775d9e5723ca71a48ad4c",
+    "baseline_day": "2026-12-25",
+    "effective": {
+     "as_of_min": "2026-12-25",
+     "as_of_max_exclusive": "2027-01-01",
+     "years": [
+      2026
+     ],
+     "rule": "仅当 as_of ∈ 生效年度且 as_of >= baseline_day 时按冻结基底做每日增量；缺失/损坏/越界一律显式失败，禁止回退或静默换包"
+    },
+    "rule_fingerprint": "02d73b74e01d",
+    "year_bases": {
+     "2021": 54,
+     "2022": 50,
+     "2023": 10,
+     "2024": 10,
+     "2025": 15,
+     "2026": 34
+    },
+    "selected_year": 2026,
+    "barrier_spec": {
+     "id": "WIDE_TP",
+     "k_tp": 1.5,
+     "k_sl": 1.0
+    },
+    "thresholds": {
+     "delta": 0.0,
+     "kappa": 1.0,
+     "rho": 0.5
+    },
+    "model_pack": {
+     "file": "crypto_1d_2026_WIDE_TP_e3735a70cd0a8e7f8ded.pkl",
+     "file_sha256": "4f0214266677b0aa5d5e102aedb15f12d0d62ce20f75a0e985eeb3a5950d02cf",
+     "pack_sha256": "e3735a70cd0a8e7f8deddbfdc20e082b07d1d0865edd500b893ce2392dd82ff8",
+     "model_content_sha256": "e3735a70cd0a8e7f8deddbfdc20e082b07d1d0865edd500b893ce2392dd82ff8"
+    },
+    "exit_policy": {
+     "holding_bars": [
+      4,
+      6
+     ],
+     "latest_exit_bars": 6,
+     "hard_stop_pct": 5.0,
+     "hard_stop_basis": "net_including_round_trip_cost",
+     "exit_policy": {
+      "horizon_min_bars": 4,
+      "horizon_max_bars": 6,
+      "holding_bars_default": [
+       4,
+       6
+      ],
+      "sigma_window": 60,
+      "sigma_basis": "log_return_std_60d",
+      "barrier_scale": "sigma_t_sqrt_n",
+      "barrier_profiles": [
+       {
+        "id": "SIGMA_0.75_0.75",
+        "k_tp": 0.75,
+        "k_sl": 0.75
+       },
+       {
+        "id": "SIGMA_1.00_1.00",
+        "k_tp": 1.0,
+        "k_sl": 1.0
+       }
+      ],
+      "default_barrier_id": "SIGMA_0.75_0.75",
+      "movetp": {
+       "id": "MOVETP_SQRTN_1.0_0.5",
+       "activate_sigma_sqrt_n": 1.0,
+       "trail_sigma_sqrt_n": 0.5,
+       "initial_stop_sigma_sqrt_n": 1.0,
+       "lock_profit": true
+      },
+      "max_loss_pct": 5.0,
+      "max_loss_basis": "net_including_round_trip_cost",
+      "max_loss_fill": "intrabar_stop_or_gap_open_adverse_first",
+      "max_loss_scope": "per_trade",
+      "avoid_defaults": [
+       {
+        "id": "FIXED_BP_150_500",
+        "reason": "紧固定 bp 止损被日波动噪声反复扫损"
+       },
+       {
+        "id": "TRAIL_ONLY",
+        "reason": "纯追踪止损 n=6 中位 -144.2bp"
+       },
+       {
+        "id": "TIMESTOP_K2",
+        "reason": "第 2 根时间止损 n=6 中位 -116.4bp"
+       }
+      ],
+      "excluded_year_segments": [
+       2022,
+       2026
+      ],
+      "provenance": {
+       "source": "docs/机会捕获口径研究_20261225.html",
+       "evidence_class": "development_exposed",
+       "development_exposed": true,
+       "research_only": true,
+       "accepted": false,
+       "shadow_confirmed": false
+      }
+     }
+    },
+    "round_trip_cost_bp": 10.0,
+    "evidence": {
+     "development_exposed": true,
+     "research_only": true,
+     "accepted": false,
+     "shadow_confirmed": false,
+     "api_whitelist": false,
+     "note": "冻结基底为开发期暴露研究口径；不宣称统计显著、不自动下单"
+    }
+   }
   }
  ],
  "development_exposed": true,

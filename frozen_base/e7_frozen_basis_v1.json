@@ -1,0 +1,994 @@
+{
+ "schema": "e7_frozen_basis_v1",
+ "version": "v1",
+ "basis_id": "e7-frozen-2026-wide_tp-v1",
+ "engine": "E7",
+ "engine_version": "e7_annual_v1",
+ "market": "crypto_1d",
+ "created_at": "2026-12-26T02:00:03Z",
+ "baseline_day": "2026-12-25",
+ "effective": {
+  "as_of_min": "2026-12-25",
+  "as_of_max_exclusive": "2027-01-01",
+  "years": [
+   2026
+  ],
+  "rule": "仅当 as_of ∈ 生效年度且 as_of >= baseline_day 时按冻结基底做每日增量；缺失/损坏/越界一律显式失败，禁止回退或静默换包"
+ },
+ "rule_hash": "02d73b74e01d",
+ "eligibility_hash": "3489ff8e13eb20af165f64ebb994adde10c13218568a3cec405cc5887660cb1c",
+ "model_pack_hash": "e3735a70cd0a8e7f8deddbfdc20e082b07d1d0865edd500b893ce2392dd82ff8",
+ "model_structure": [
+  {
+   "H": 2,
+   "side": 1,
+   "path_structure_id": "d7f6574d1f950fa3fee0c157280de4ae0df67ec1ff8ac84d1f6a0853b236b11c",
+   "path_model_family": "HistGradientBoostingClassifier",
+   "path_candidate": {
+    "family": "tree",
+    "preset": "T3"
+   },
+   "path_artifact_sha256": "ffe554ec2c45001501513f3b882abc34769f0c8f6ac51ea5de6246242b86eed5",
+   "return_structure_id": "743ec9036f00547fea8b870101473803a9246141e7f6a5a2e82f4d283eedf31d",
+   "return_model_family": "HistGradientBoostingRegressor",
+   "return_candidate": {
+    "family": "tree",
+    "preset": "T4"
+   },
+   "return_artifact_sha256": "bbc12c6eba840ad79a2d1ecdc0723c884cd723f8c3ba56db8ad15397c3b2d35d",
+   "path_calibration_data_sha256": "51a6fd7644374e381fced862ec343a6d86146d9978c0e4c61ce9398266844665",
+   "return_calibration_data_sha256": "09bfe395fb2d4c6f869029213e030a7017cb14d6d4d74d2759542fd377500dae"
+  },
+  {
+   "H": 2,
+   "side": -1,
+   "path_structure_id": "4169ed5207f171617d6952266eb15e1143edf6a009009e7145f3904a0f412717",
+   "path_model_family": "HistGradientBoostingClassifier",
+   "path_candidate": {
+    "family": "tree",
+    "preset": "T1"
+   },
+   "path_artifact_sha256": "9af1d12b3d5f353c61b9b7fff8b3e34200840a0ddab79b55b950a2e40b1e3ed8",
+   "return_structure_id": "fe1ad6b88e34ccd7ce9c58d8c55f9fd8e07b086b81d577e6e18faad807f548ab",
+   "return_model_family": "HistGradientBoostingRegressor",
+   "return_candidate": {
+    "family": "tree",
+    "preset": "T4"
+   },
+   "return_artifact_sha256": "6cbddbe1bf29cb28ee04eabe1f5e0e12eb8d0510819cb04d64b15308a3a60b3f",
+   "path_calibration_data_sha256": "ab534e70c623119f787ff804c5797a7c6f9260084de17522eca71c78ad096dab",
+   "return_calibration_data_sha256": "d46f5abd62b6669b03070ff766b6306db15d90d12117fa04e2d680d62f517861"
+  },
+  {
+   "H": 4,
+   "side": 1,
+   "path_structure_id": "2c8c9dea10307690a18aec4e55455bec93e55775572cb03898723d6c3b37de43",
+   "path_model_family": "HistGradientBoostingClassifier",
+   "path_candidate": {
+    "family": "tree",
+    "preset": "T3"
+   },
+   "path_artifact_sha256": "d16dddada7df036ae1d1d776c25e94847c2feffb740757e73655d664af559069",
+   "return_structure_id": "f9a853434889b3f16788af3c829818d6d52ba7177ff318c2f7942a0453d5b7bf",
+   "return_model_family": "HistGradientBoostingRegressor",
+   "return_candidate": {
+    "family": "tree",
+    "preset": "T3"
+   },
+   "return_artifact_sha256": "5812c3a3bd0eeb7dd88811f4669b92339c6fe245230a1bee19b355b3b752c6a6",
+   "path_calibration_data_sha256": "d276db175e1775c1030c50085b422b86066b90bb7c91bc67889bf0ad67a54c37",
+   "return_calibration_data_sha256": "e88e8d606b82ed257446efaa10d0b6b044f620ee8cb169de4a895691351c37fc"
+  },
+  {
+   "H": 4,
+   "side": -1,
+   "path_structure_id": "cdc0c36a5efe5b3b0ff534c52fa58cdb3d3190ff20af2c75b397b84d43af3737",
+   "path_model_family": "HistGradientBoostingClassifier",
+   "path_candidate": {
+    "family": "tree",
+    "preset": "T1"
+   },
+   "path_artifact_sha256": "b5726e1368373fcde82efbd643a5a2037ecaa08e2b5630e3243f258d4a90f15b",
+   "return_structure_id": "f0f8992da5ee4706a1bf496255dd76892399ee6921bd8c5b1ae8179e25f5bd27",
+   "return_model_family": "HistGradientBoostingRegressor",
+   "return_candidate": {
+    "family": "tree",
+    "preset": "T3"
+   },
+   "return_artifact_sha256": "e1c0c3c9c141497f317f8670102a844755f8593c6682b235db2233d18fc467c0",
+   "path_calibration_data_sha256": "69a8b3bd18172ffbfb0cee7383e1b9d8ff30bd19a5c7dee63ce66416861b8dba",
+   "return_calibration_data_sha256": "0c62d423da13cd7fdb29d8ef5680fe775fb96907df1edaecdbc5378338eb149e"
+  },
+  {
+   "H": 6,
+   "side": 1,
+   "path_structure_id": "20198726ff4336c51cbf67893674479822d6118865d8daf1540174aed0a1bc17",
+   "path_model_family": "pooled_multinomial_logistic",
+   "path_candidate": {
+    "family": "linear",
+    "lambda_global": 0.0001
+   },
+   "path_artifact_sha256": "2002976b5dcf426fc66b28d6844100190f072729c7c286489cd7119b34895713",
+   "return_structure_id": "38b2b08f3244dd8db2ee0e5e5b14e2cdd86c7926fe2b9832459f5ddfce6d3397",
+   "return_model_family": "HistGradientBoostingRegressor",
+   "return_candidate": {
+    "family": "tree",
+    "preset": "T2"
+   },
+   "return_artifact_sha256": "68956905fb03e15ed6c4d8f752cc055f94bf2f41dd3f78116fa71214a7348d5e",
+   "path_calibration_data_sha256": "3f68cd2e753f838002bd27a17203ef2af1672cfe60c6c77a2126e452427c6ed6",
+   "return_calibration_data_sha256": "a88e098f527f0a546acc3bdd159bb48fb86079302bb9e10da5a8fd8efc1d1b89"
+  },
+  {
+   "H": 6,
+   "side": -1,
+   "path_structure_id": "fd48ca432bf5acdb5dc64836151743373ba362300102fb2a88388e37b481b8d2",
+   "path_model_family": "HistGradientBoostingClassifier",
+   "path_candidate": {
+    "family": "tree",
+    "preset": "T1"
+   },
+   "path_artifact_sha256": "e6b613d93ce71091c54410c780a6c38ee4aa1db0327c67fedb16a7ec5cac8f0d",
+   "return_structure_id": "b644f973a61fbe964b73d817fd1fd6d0abb93eaf85e180fbd6c9c37c8ae133ae",
+   "return_model_family": "HistGradientBoostingRegressor",
+   "return_candidate": {
+    "family": "tree",
+    "preset": "T4"
+   },
+   "return_artifact_sha256": "fa22cfcc03723f57f44dd499d0633f4d4331314f03e6c6e8290cb9f9252f51c3",
+   "path_calibration_data_sha256": "fe737c1c2b240b7b010296d4cb714bb05a6177195161b4eacc2de1e1a73df988",
+   "return_calibration_data_sha256": "acfb2445757bcc2b44ba4e1bd3883cee9ef609511ce78bfbacabaeccca1a8bff"
+  }
+ ],
+ "effective_time_ns": 1798156800000000000,
+ "training_label_end_ns": 1767139200000000000,
+ "calibration_label_end_ns": 1767139200000000000,
+ "round_trip_cost_bp": 10.0,
+ "selected_barrier": {
+  "year": 2026,
+  "id": "WIDE_TP",
+  "k_tp": 1.5,
+  "k_sl": 1.0,
+  "thresholds": {
+   "delta": 0.0,
+   "kappa": 1.0,
+   "rho": 0.5
+  },
+  "min_closed_trades": 34,
+  "inner_year": 2025,
+  "selection_id": "3926374a217a2732b286a7ffeb0065d4943542f0a75ab155ff7ae01486dec90e",
+  "decision_status": "estimable",
+  "pack_valid": true
+ },
+ "model_pack": {
+  "file": "crypto_1d_2026_WIDE_TP_e3735a70cd0a8e7f8ded.pkl",
+  "file_sha256": "4f0214266677b0aa5d5e102aedb15f12d0d62ce20f75a0e985eeb3a5950d02cf",
+  "bytes": 8289284,
+  "pack_sha256": "e3735a70cd0a8e7f8deddbfdc20e082b07d1d0865edd500b893ce2392dd82ff8",
+  "model_content_sha256": "e3735a70cd0a8e7f8deddbfdc20e082b07d1d0865edd500b893ce2392dd82ff8",
+  "v1_pack_sha256": "81871d55d272ac5baade39d4296ef9cec7e17ed1dd5128bf8326b05e917b0eba",
+  "barrier_spec": {
+   "id": "WIDE_TP",
+   "k_tp": 1.5,
+   "k_sl": 1.0
+  },
+  "thresholds": {
+   "delta": 0.0,
+   "kappa": 1.0,
+   "rho": 0.5
+  },
+  "selection_id": "3926374a217a2732b286a7ffeb0065d4943542f0a75ab155ff7ae01486dec90e",
+  "feature_names": [
+   "rev1",
+   "rev2",
+   "rev3",
+   "rev5",
+   "rev10",
+   "rev_combo",
+   "rev_rsi",
+   "rev_bb",
+   "volz",
+   "rv_ratio",
+   "atr_pct",
+   "pos20",
+   "trend_ret_20",
+   "trend_ret_60",
+   "ma_gap_10_30",
+   "trend_efficiency_20",
+   "parkinson_20",
+   "downside_vol_20",
+   "vol_price_corr_20",
+   "amihud_20"
+  ],
+  "feature_hash": "d078c3e343540b0e0cc44da587c2f290b11a98a740eb143d80dc479d9cae70f5",
+  "implementation_hash": "88ac608a8e5f2ac6bb68ed41a48c2c996af10703d3d7b8107213544b889fc056",
+  "config_hash": "de4c4e24f4ed1da3b447d51c237feabf4d4459ba4167df7b3275f3f577349159",
+  "input_hash": "57d0a4a7f413c1962ae96eb744ab8dcd17cb5e14469f9270a802f1eec0f5a34c",
+  "calibration_sample_n": 24533,
+  "retrain": {
+   "source_run": "retrained_2026_WIDE_TP",
+   "outer_year": 2026,
+   "inner_year": 2025,
+   "inner_min_closed_trades": 34,
+   "training_label_cutoff": "label_year < 2026",
+   "calibration_label_cutoff": "label_year < 2026",
+   "inner_selection_seconds": 90.4,
+   "outer_fit_seconds": 39.8,
+   "retrain_total_seconds": 140.8,
+   "real_fit_count": 12,
+   "retrained_at_utc": "2026-12-26T01:54:16Z",
+   "refit_prediction_identical": true,
+   "evidence_class": "development_exposed / research_only / accepted=false"
+  }
+ },
+ "annual_variables": {
+  "schema": "mainstream_v2_annual_vars_v1",
+  "market": "crypto_1d",
+  "calc_version": 1,
+  "rule_fingerprint": "02d73b74e01d",
+  "policy": {
+   "schema": "mainstream_v2_annual_base_v1",
+   "rule_version": "annual_base_v1",
+   "method": "candidate_quantile",
+   "candidate_percentile": 20,
+   "candidate_window": 1,
+   "quantile": 0.2,
+   "window": 3,
+   "stat": "median",
+   "cycle_mode": "feature",
+   "cycle_window": 4,
+   "cycle_blend_weight": 0.5,
+   "floor": 10,
+   "cap": 100,
+   "min_history_years": 2,
+   "fallback_min_closed": 30,
+   "ridge_lambda": 1.0,
+   "min_stratum_years": 2,
+   "calibration_clip": [
+    0.5,
+    2.0
+   ]
+  },
+  "generated_at": "2025-12-29T00:00:00+00:00",
+  "years": {
+   "2021": {
+    "min_closed_trades": 54,
+    "base_mode": "candidate_quantile",
+    "fallback_used": false,
+    "cycle": {
+     "available": true,
+     "as_of_date": "2020-12-31",
+     "last_breadth_regime": 0,
+     "last_btc_regime": 0,
+     "last_bull_share": 0.5,
+     "last_range_share": 0.3,
+     "last_bear_share": 0.2,
+     "last_btc_score": 1.0,
+     "last_btc_drawdown": 0.0,
+     "last_median_score": 0.3547833093158065,
+     "last_median_drawdown": -0.046919258213015125,
+     "last_median_vol_rank": 0.766,
+     "prev_year_majority_breadth_regime": 0,
+     "prev_year_mean_bull_share": 0.1761384335154827,
+     "prev_year_mean_bear_share": 0.4332422586520947,
+     "prev_year_mean_btc_score": 0.29064731026670965
+    },
+    "barrier_spec": {
+     "id": "WIDE_TP",
+     "k_tp": 1.5,
+     "k_sl": 1.0
+    },
+    "thresholds": {
+     "delta": 0.0,
+     "kappa": 1.0,
+     "rho": 0.5
+    },
+    "inner_evaluations": {
+     "2_-1": {
+      "H": 2,
+      "side": -1,
+      "conservative_score": -305.5929960230923,
+      "n_closed": 129,
+      "n_symbols": 7,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "2_1": {
+      "H": 2,
+      "side": 1,
+      "conservative_score": 8.706242979730884,
+      "n_closed": 108,
+      "n_symbols": 7,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "4_-1": {
+      "H": 4,
+      "side": -1,
+      "conservative_score": -354.2717924994956,
+      "n_closed": 76,
+      "n_symbols": 7,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "4_1": {
+      "H": 4,
+      "side": 1,
+      "conservative_score": 73.12931238689471,
+      "n_closed": 73,
+      "n_symbols": 7,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "6_-1": {
+      "H": 6,
+      "side": -1,
+      "conservative_score": -982.6019370964618,
+      "n_closed": 65,
+      "n_symbols": 7,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "6_1": {
+      "H": 6,
+      "side": 1,
+      "conservative_score": 88.7499634077949,
+      "n_closed": 83,
+      "n_symbols": 7,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     }
+    },
+    "pack_valid": true,
+    "decision_status": "estimable",
+    "selection_reason": null,
+    "realized_closed_trades": 400,
+    "model_pack": {
+     "file": "crypto_1d_2021_WIDE_TP_8747689e6ff796e7f9e5.pkl",
+     "sha256": "ca290b654ee54ad89bf0b0fe18b5da7a6a613d00fb6d13344ec87791b5b343bd",
+     "model_content_sha256": null
+    }
+   },
+   "2022": {
+    "min_closed_trades": 50,
+    "base_mode": "candidate_quantile",
+    "fallback_used": false,
+    "cycle": {
+     "available": true,
+     "as_of_date": "2021-12-31",
+     "last_breadth_regime": 2,
+     "last_btc_regime": 2,
+     "last_bull_share": 0.0,
+     "last_range_share": 0.0,
+     "last_bear_share": 1.0,
+     "last_btc_score": 0.0718162999950526,
+     "last_btc_drawdown": -0.3155666505691229,
+     "last_median_score": 0.020633107519359845,
+     "last_median_drawdown": -0.5282290550731836,
+     "last_median_vol_rank": 0.216,
+     "prev_year_majority_breadth_regime": 0,
+     "prev_year_mean_bull_share": 0.24958904109589045,
+     "prev_year_mean_bear_share": 0.4389041095890411,
+     "prev_year_mean_btc_score": 0.02614779546035836
+    },
+    "barrier_spec": {
+     "id": "BALANCED",
+     "k_tp": 1.0,
+     "k_sl": 1.0
+    },
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 1.0,
+     "rho": 0.5
+    },
+    "inner_evaluations": {
+     "2_-1": {
+      "H": 2,
+      "side": -1,
+      "conservative_score": -139.23534534620123,
+      "n_closed": 146,
+      "n_symbols": 9,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "2_1": {
+      "H": 2,
+      "side": 1,
+      "conservative_score": 31.61185836315925,
+      "n_closed": 270,
+      "n_symbols": 9,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "4_-1": {
+      "H": 4,
+      "side": -1,
+      "conservative_score": -110.75883572458214,
+      "n_closed": 80,
+      "n_symbols": 9,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "4_1": {
+      "H": 4,
+      "side": 1,
+      "conservative_score": -152.6973561358705,
+      "n_closed": 323,
+      "n_symbols": 9,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "6_-1": {
+      "H": 6,
+      "side": -1,
+      "conservative_score": -73.38904291941486,
+      "n_closed": 50,
+      "n_symbols": 9,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "6_1": {
+      "H": 6,
+      "side": 1,
+      "conservative_score": -125.41532128261059,
+      "n_closed": 317,
+      "n_symbols": 9,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     }
+    },
+    "pack_valid": true,
+    "decision_status": "estimable",
+    "selection_reason": null,
+    "realized_closed_trades": 191,
+    "model_pack": {
+     "file": "crypto_1d_2022_BALANCED_eeb4792a710c34a6f339.pkl",
+     "sha256": "6bc041dc5413c98dbdf8c571c34e7011ec657a48904778e86268fa357780198f",
+     "model_content_sha256": null
+    }
+   },
+   "2023": {
+    "min_closed_trades": 10,
+    "base_mode": "candidate_quantile",
+    "fallback_used": false,
+    "cycle": {
+     "available": true,
+     "as_of_date": "2022-12-31",
+     "last_breadth_regime": 2,
+     "last_btc_regime": 2,
+     "last_bull_share": 0.0,
+     "last_range_share": 0.0,
+     "last_bear_share": 1.0,
+     "last_btc_score": -0.29643399940529397,
+     "last_btc_drawdown": -0.5907988110645406,
+     "last_median_score": -0.6461998052353779,
+     "last_median_drawdown": -0.5879961317227465,
+     "last_median_vol_rank": 0.149,
+     "prev_year_majority_breadth_regime": 2,
+     "prev_year_mean_bull_share": 0.0,
+     "prev_year_mean_bear_share": 0.9583561643835616,
+     "prev_year_mean_btc_score": -0.18300623631135743
+    },
+    "barrier_spec": {
+     "id": "WIDE_TP",
+     "k_tp": 1.5,
+     "k_sl": 1.0
+    },
+    "thresholds": {
+     "delta": 0.0,
+     "kappa": 1.0,
+     "rho": 0.5
+    },
+    "inner_evaluations": {
+     "2_-1": {
+      "H": 2,
+      "side": -1,
+      "conservative_score": 145.89876207635325,
+      "n_closed": 12,
+      "n_symbols": 6,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "2_1": {
+      "H": 2,
+      "side": 1,
+      "conservative_score": -145.27497946537062,
+      "n_closed": 235,
+      "n_symbols": 9,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "4_-1": {
+      "H": 4,
+      "side": -1,
+      "conservative_score": -1111.7273904592748,
+      "n_closed": 5,
+      "n_symbols": 4,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "4_1": {
+      "H": 4,
+      "side": 1,
+      "conservative_score": -322.5832072500103,
+      "n_closed": 162,
+      "n_symbols": 9,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "6_-1": {
+      "H": 6,
+      "side": -1,
+      "conservative_score": -1316.0796188534873,
+      "n_closed": 3,
+      "n_symbols": 3,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "6_1": {
+      "H": 6,
+      "side": 1,
+      "conservative_score": -474.5759618069093,
+      "n_closed": 139,
+      "n_symbols": 9,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     }
+    },
+    "pack_valid": true,
+    "decision_status": "estimable",
+    "selection_reason": null,
+    "realized_closed_trades": 35,
+    "model_pack": {
+     "file": "crypto_1d_2023_WIDE_TP_44082e499ffcb483346e.pkl",
+     "sha256": "72a9b8ff59d039a514557b4b0dc3d4b49fa5a42e5ce3de56c5595f91d0ab3627",
+     "model_content_sha256": null
+    }
+   },
+   "2024": {
+    "min_closed_trades": 10,
+    "base_mode": "candidate_quantile",
+    "fallback_used": false,
+    "cycle": {
+     "available": true,
+     "as_of_date": "2023-12-31",
+     "last_breadth_regime": 0,
+     "last_btc_regime": 0,
+     "last_bull_share": 0.5,
+     "last_range_share": 0.3,
+     "last_bear_share": 0.2,
+     "last_btc_score": -0.22533629357434568,
+     "last_btc_drawdown": -0.04272962865446295,
+     "last_median_score": -0.09945405182470496,
+     "last_median_drawdown": -0.11903759642292927,
+     "last_median_vol_rank": 0.375,
+     "prev_year_majority_breadth_regime": 2,
+     "prev_year_mean_bull_share": 0.1506849315068493,
+     "prev_year_mean_bear_share": 0.5101369863013698,
+     "prev_year_mean_btc_score": 0.21620010681295548
+    },
+    "barrier_spec": {
+     "id": "WIDE_TP",
+     "k_tp": 1.5,
+     "k_sl": 1.0
+    },
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 1.5,
+     "rho": 0.5
+    },
+    "inner_evaluations": {
+     "2_-1": {
+      "H": 2,
+      "side": -1,
+      "conservative_score": -115.84084524391088,
+      "n_closed": 35,
+      "n_symbols": 10,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "2_1": {
+      "H": 2,
+      "side": 1,
+      "conservative_score": -18.821494958945124,
+      "n_closed": 63,
+      "n_symbols": 9,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "4_-1": {
+      "H": 4,
+      "side": -1,
+      "conservative_score": -86.18077488333492,
+      "n_closed": 24,
+      "n_symbols": 9,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "4_1": {
+      "H": 4,
+      "side": 1,
+      "conservative_score": 12.648100942038766,
+      "n_closed": 60,
+      "n_symbols": 10,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "6_-1": {
+      "H": 6,
+      "side": -1,
+      "conservative_score": 9.172654564799286,
+      "n_closed": 16,
+      "n_symbols": 8,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "6_1": {
+      "H": 6,
+      "side": 1,
+      "conservative_score": -84.50056360873079,
+      "n_closed": 60,
+      "n_symbols": 10,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     }
+    },
+    "pack_valid": true,
+    "decision_status": "estimable",
+    "selection_reason": null,
+    "realized_closed_trades": 133,
+    "model_pack": {}
+   },
+   "2025": {
+    "min_closed_trades": 15,
+    "base_mode": "candidate_quantile",
+    "fallback_used": false,
+    "cycle": {
+     "available": true,
+     "as_of_date": "2024-12-31",
+     "last_breadth_regime": 0,
+     "last_btc_regime": 0,
+     "last_bull_share": 0.3,
+     "last_range_share": 0.4,
+     "last_bear_share": 0.3,
+     "last_btc_score": -0.5417615983494241,
+     "last_btc_drawdown": -0.11831996121120392,
+     "last_median_score": -0.7655383228586234,
+     "last_median_drawdown": -0.2516478211013345,
+     "last_median_vol_rank": 0.638,
+     "prev_year_majority_breadth_regime": 0,
+     "prev_year_mean_bull_share": 0.2341530054644809,
+     "prev_year_mean_bear_share": 0.43060109289617476,
+     "prev_year_mean_btc_score": 0.08182191564903235
+    },
+    "barrier_spec": {
+     "id": "BALANCED",
+     "k_tp": 1.0,
+     "k_sl": 1.0
+    },
+    "thresholds": {
+     "delta": 0.025,
+     "kappa": 1.0,
+     "rho": 0.5
+    },
+    "inner_evaluations": {
+     "2_-1": {
+      "H": 2,
+      "side": -1,
+      "conservative_score": 58.53305352738075,
+      "n_closed": 35,
+      "n_symbols": 10,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "2_1": {
+      "H": 2,
+      "side": 1,
+      "conservative_score": -161.18089862122793,
+      "n_closed": 57,
+      "n_symbols": 9,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "4_-1": {
+      "H": 4,
+      "side": -1,
+      "conservative_score": -236.22112872148438,
+      "n_closed": 16,
+      "n_symbols": 7,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "4_1": {
+      "H": 4,
+      "side": 1,
+      "conservative_score": -324.2761091968056,
+      "n_closed": 72,
+      "n_symbols": 10,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "6_-1": {
+      "H": 6,
+      "side": -1,
+      "conservative_score": -307.17527426592903,
+      "n_closed": 14,
+      "n_symbols": 7,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "6_1": {
+      "H": 6,
+      "side": 1,
+      "conservative_score": -255.94320417129586,
+      "n_closed": 71,
+      "n_symbols": 10,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     }
+    },
+    "pack_valid": true,
+    "decision_status": "estimable",
+    "selection_reason": null,
+    "realized_closed_trades": 52,
+    "model_pack": {
+     "file": "crypto_1d_2025_BALANCED_ac37e9cfa85df72cf5d4.pkl",
+     "sha256": "f195ef5e060523a404af373d556721482e2b0fcc5f2a2f6cdc768098cf24e6a5",
+     "model_content_sha256": null
+    }
+   },
+   "2026": {
+    "min_closed_trades": 34,
+    "base_mode": "candidate_quantile",
+    "fallback_used": false,
+    "cycle": {
+     "available": true,
+     "as_of_date": "2025-12-31",
+     "last_breadth_regime": 2,
+     "last_btc_regime": 1,
+     "last_bull_share": 0.0,
+     "last_range_share": 0.1,
+     "last_bear_share": 0.9,
+     "last_btc_score": 0.28191410193936656,
+     "last_btc_drawdown": -0.2968935782498334,
+     "last_median_score": -0.26072493109241357,
+     "last_median_drawdown": -0.48873217870457614,
+     "last_median_vol_rank": 0.061,
+     "prev_year_majority_breadth_regime": 2,
+     "prev_year_mean_bull_share": 0.14054794520547947,
+     "prev_year_mean_bear_share": 0.5824657534246577,
+     "prev_year_mean_btc_score": -0.044719329727699715
+    },
+    "barrier_spec": {
+     "id": "WIDE_TP",
+     "k_tp": 1.5,
+     "k_sl": 1.0
+    },
+    "thresholds": {
+     "delta": 0.0,
+     "kappa": 1.0,
+     "rho": 0.5
+    },
+    "inner_evaluations": {
+     "2_-1": {
+      "H": 2,
+      "side": -1,
+      "conservative_score": 42.613613286991,
+      "n_closed": 76,
+      "n_symbols": 9,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "2_1": {
+      "H": 2,
+      "side": 1,
+      "conservative_score": -153.09734253974995,
+      "n_closed": 143,
+      "n_symbols": 10,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "4_-1": {
+      "H": 4,
+      "side": -1,
+      "conservative_score": -193.8616695935079,
+      "n_closed": 37,
+      "n_symbols": 8,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "4_1": {
+      "H": 4,
+      "side": 1,
+      "conservative_score": -219.20251062279632,
+      "n_closed": 133,
+      "n_symbols": 10,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "6_-1": {
+      "H": 6,
+      "side": -1,
+      "conservative_score": -210.21616680517238,
+      "n_closed": 40,
+      "n_symbols": 8,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     },
+     "6_1": {
+      "H": 6,
+      "side": 1,
+      "conservative_score": -231.79701783408044,
+      "n_closed": 124,
+      "n_symbols": 10,
+      "cluster_ok": true,
+      "block_ok": true,
+      "review_required": 0
+     }
+    },
+    "pack_valid": true,
+    "decision_status": "estimable",
+    "selection_reason": null,
+    "realized_closed_trades": 36,
+    "model_pack": {
+     "file": "crypto_1d_2026_WIDE_TP_e3735a70cd0a8e7f8ded.pkl",
+     "sha256": "4f0214266677b0aa5d5e102aedb15f12d0d62ce20f75a0e985eeb3a5950d02cf",
+     "model_content_sha256": "e3735a70cd0a8e7f8deddbfdc20e082b07d1d0865edd500b893ce2392dd82ff8"
+    }
+   }
+  },
+  "defaults": {
+   "fallback_min_closed_trades": 30,
+   "barrier_spec": {
+    "id": "BALANCED",
+    "k_tp": 1.0,
+    "k_sl": 1.0
+   },
+   "thresholds": {
+    "delta": 0.05,
+    "rho": 0.5,
+    "kappa": 1.0
+   }
+  },
+  "provenance": {
+   "development_exposed": true,
+   "research_only": true,
+   "accepted": false,
+   "shadow_confirmed": false,
+   "api_whitelist": false,
+   "source": "crypto_1d_annual_base_report_data_v1",
+   "policy_name": "D3_cand_p20_feature"
+  },
+  "variables_content_sha256": "02d4dd4fcabb32b00c37131b175b6f6ae2e3f6ea967216395bf5aa21580199c9",
+  "variables_raw_sha256": "751c7499fa589a736c740c0e0579464fb40a226387e9b5ce7749e097630d5db0",
+  "year_bases": {
+   "2021": 54,
+   "2022": 50,
+   "2023": 10,
+   "2024": 10,
+   "2025": 15,
+   "2026": 34
+  },
+  "selected_year": 2026,
+  "inner_min_closed_trades": 34
+ },
+ "exit_policy": {
+  "holding_bars": [
+   4,
+   6
+  ],
+  "latest_exit_bars": 6,
+  "hard_stop_pct": 5.0,
+  "hard_stop_basis": "net_including_round_trip_cost",
+  "exit_policy": {
+   "horizon_min_bars": 4,
+   "horizon_max_bars": 6,
+   "holding_bars_default": [
+    4,
+    6
+   ],
+   "sigma_window": 60,
+   "sigma_basis": "log_return_std_60d",
+   "barrier_scale": "sigma_t_sqrt_n",
+   "barrier_profiles": [
+    {
+     "id": "SIGMA_0.75_0.75",
+     "k_tp": 0.75,
+     "k_sl": 0.75
+    },
+    {
+     "id": "SIGMA_1.00_1.00",
+     "k_tp": 1.0,
+     "k_sl": 1.0
+    }
+   ],
+   "default_barrier_id": "SIGMA_0.75_0.75",
+   "movetp": {
+    "id": "MOVETP_SQRTN_1.0_0.5",
+    "activate_sigma_sqrt_n": 1.0,
+    "trail_sigma_sqrt_n": 0.5,
+    "initial_stop_sigma_sqrt_n": 1.0,
+    "lock_profit": true
+   },
+   "max_loss_pct": 5.0,
+   "max_loss_basis": "net_including_round_trip_cost",
+   "max_loss_fill": "intrabar_stop_or_gap_open_adverse_first",
+   "max_loss_scope": "per_trade",
+   "avoid_defaults": [
+    {
+     "id": "FIXED_BP_150_500",
+     "reason": "紧固定 bp 止损被日波动噪声反复扫损"
+    },
+    {
+     "id": "TRAIL_ONLY",
+     "reason": "纯追踪止损 n=6 中位 -144.2bp"
+    },
+    {
+     "id": "TIMESTOP_K2",
+     "reason": "第 2 根时间止损 n=6 中位 -116.4bp"
+    }
+   ],
+   "excluded_year_segments": [
+    2022,
+    2026
+   ],
+   "provenance": {
+    "source": "docs/机会捕获口径研究_20261225.html",
+    "evidence_class": "development_exposed",
+    "development_exposed": true,
+    "research_only": true,
+    "accepted": false,
+    "shadow_confirmed": false
+   }
+  }
+ },
+ "evidence": {
+  "development_exposed": true,
+  "research_only": true,
+  "accepted": false,
+  "shadow_confirmed": false,
+  "api_whitelist": false,
+  "note": "冻结基底为开发期暴露研究口径；不宣称统计显著、不自动下单"
+ },
+ "development_exposed": true,
+ "research_only": true,
+ "accepted": false,
+ "shadow_confirmed": false,
+ "api_whitelist": false,
+ "manifest_sha256": "609af15e31637e54b4d9d1a11bdf71d4f51b99dcda5ba34424a8c1cc98addc55"
+}
