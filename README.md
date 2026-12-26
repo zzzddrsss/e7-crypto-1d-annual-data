@@ -1,4 +1,4 @@
-# crypto-1d-annual-data — E7 加密 1D 年度基底只读产物
+# e7-crypto-1d-annual-data — E7 加密 1D 年度基底只读产物
 
 E7（加密 1D，`market=crypto_1d`）年度基底与每日增量的**只读研究产物**（对齐 E4 `e4-market47-data` 组织方式）。
 本仓只放聚合后的研究产物，不含代码、基底原始行情或模型权重。
