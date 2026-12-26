@@ -13,9 +13,9 @@
  "n_symbols": 10,
  "n_actions": 0,
  "file": "daily/20261225.json",
- "bytes": 46933,
- "sha256": "02584644b2c87d6b89393440b71a2eae179886787f29a096e0991701212d1e6e",
- "published_at": "2026-12-26T02:55:37.666378+00:00",
+ "bytes": 46918,
+ "sha256": "06cd604da6ea559337c2c4e79f3a1fdaebb734013301475e7696189399aa64fb",
+ "published_at": "2026-12-26T03:58:51.615811+00:00",
  "development_exposed": true,
  "research_only": true,
  "accepted": false,
@@ -211,7 +211,7 @@
    4,
    6
   ],
-  "label": "E7 加密 1D 年度基底",
+  "label": "E7 加密 1D",
   "latest_exit_bars": 6,
   "version": "e7_annual_v1"
  }
