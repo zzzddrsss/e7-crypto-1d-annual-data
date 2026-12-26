@@ -8,9 +8,9 @@
  "rule_fingerprint": "02d73b74e01d",
  "spec_id": "f9af2edc6564",
  "base_policy_id": "ca085682",
- "sha256": "751c7499fa589a736c740c0e0579464fb40a226387e9b5ce7749e097630d5db0",
- "content_sha256": "02d4dd4fcabb32b00c37131b175b6f6ae2e3f6ea967216395bf5aa21580199c9",
- "bytes": 16222,
+ "sha256": "750950100c80536b39170af248d1b4cd4c18caae03f252419aae098522aaae9a",
+ "content_sha256": "0a59d2bc143a71ebe7ae18be6f34e0c59e4f835d3740532887e8e1fb8f3818e5",
+ "bytes": 16564,
  "file": "variables/annual_base_v1/02d73b74e01d/annual_variables.json",
  "root_file": "annual_variables.json",
  "generated_at": "2025-12-29T00:00:00+00:00",
@@ -45,7 +45,7 @@
    2.0
   ]
  },
- "published_at": "2026-12-26T02:07:23Z",
+ "published_at": "2026-12-26T02:55:42Z",
  "provenance": {
   "development_exposed": true,
   "research_only": true,

@@ -9,15 +9,14 @@
  "baseline_day": "2026-12-25",
  "effective": {
   "as_of_min": "2026-12-25",
-  "as_of_max_exclusive": "2027-01-01",
   "years": [
    2026
   ],
-  "rule": "仅当 as_of ∈ 生效年度且 as_of >= baseline_day 时按冻结基底做每日增量；缺失/损坏/越界一律显式失败，禁止回退或静默换包"
+  "rule": "as_of >= baseline_day 起持续沿用冻结基底做每日 1D 增量（不设到期日，不做跨年度处理/重新冻结，越过年度边界仍沿用现行基底）；缺失/损坏/早于基线一律显式失败，禁止回退或静默换包"
  },
  "rule_hash": "02d73b74e01d",
- "eligibility_hash": "3489ff8e13eb20af165f64ebb994adde10c13218568a3cec405cc5887660cb1c",
- "model_pack_hash": "e3735a70cd0a8e7f8deddbfdc20e082b07d1d0865edd500b893ce2392dd82ff8",
+ "eligibility_hash": "a6a13ae739930cb6a6a13c7ac6000fd7a1312323bff8fea12fc471361e02ff77",
+ "model_pack_hash": "401e91037b6558449e846df05caecdaf5cb9e31a10be130f8c43fd1bb97b6876",
  "model_structure": [
   {
    "H": 2,
@@ -28,16 +27,16 @@
     "family": "tree",
     "preset": "T3"
    },
-   "path_artifact_sha256": "ffe554ec2c45001501513f3b882abc34769f0c8f6ac51ea5de6246242b86eed5",
+   "path_artifact_sha256": "1f1cbca274f32bd8e7af78069f1126ce238fbda699f533f3b35c1c7d2704cd62",
    "return_structure_id": "743ec9036f00547fea8b870101473803a9246141e7f6a5a2e82f4d283eedf31d",
    "return_model_family": "HistGradientBoostingRegressor",
    "return_candidate": {
     "family": "tree",
     "preset": "T4"
    },
-   "return_artifact_sha256": "bbc12c6eba840ad79a2d1ecdc0723c884cd723f8c3ba56db8ad15397c3b2d35d",
-   "path_calibration_data_sha256": "51a6fd7644374e381fced862ec343a6d86146d9978c0e4c61ce9398266844665",
-   "return_calibration_data_sha256": "09bfe395fb2d4c6f869029213e030a7017cb14d6d4d74d2759542fd377500dae"
+   "return_artifact_sha256": "1c4a782a7f24c7b414e67526586ac9cb788b8d56e41c602d5b79957e87bcd38b",
+   "path_calibration_data_sha256": "9762d4a8a146a3d772439d1b10c5c5fd09d30c84c3ebab955aeed874796b3dcb",
+   "return_calibration_data_sha256": "a2d21408548be3fd151b5a89047967782b54f7a96dca21203d42e96c196b3e84"
   },
   {
    "H": 2,
@@ -48,16 +47,16 @@
     "family": "tree",
     "preset": "T1"
    },
-   "path_artifact_sha256": "9af1d12b3d5f353c61b9b7fff8b3e34200840a0ddab79b55b950a2e40b1e3ed8",
+   "path_artifact_sha256": "c18fb663df30abac5cfbc6a7692144edcad418375183fac95122ee7d2950d995",
    "return_structure_id": "fe1ad6b88e34ccd7ce9c58d8c55f9fd8e07b086b81d577e6e18faad807f548ab",
    "return_model_family": "HistGradientBoostingRegressor",
    "return_candidate": {
     "family": "tree",
     "preset": "T4"
    },
-   "return_artifact_sha256": "6cbddbe1bf29cb28ee04eabe1f5e0e12eb8d0510819cb04d64b15308a3a60b3f",
-   "path_calibration_data_sha256": "ab534e70c623119f787ff804c5797a7c6f9260084de17522eca71c78ad096dab",
-   "return_calibration_data_sha256": "d46f5abd62b6669b03070ff766b6306db15d90d12117fa04e2d680d62f517861"
+   "return_artifact_sha256": "64ea144e32dfaf6240013cde9bced82f6928fee0b0c02efa36cb38b412b0cc90",
+   "path_calibration_data_sha256": "e23d2088eea54f2732ee9901e409bbcf6e0c15867331892200216e38e1a48a7a",
+   "return_calibration_data_sha256": "dcd267e95ae5cb3dbcbc724f96d24536cae50c80083ada0e143298a854898111"
   },
   {
    "H": 4,
@@ -68,16 +67,16 @@
     "family": "tree",
     "preset": "T3"
    },
-   "path_artifact_sha256": "d16dddada7df036ae1d1d776c25e94847c2feffb740757e73655d664af559069",
+   "path_artifact_sha256": "7d3e7f44b01992620f55f52b0a3e1a18c27010cc3576c33f62f1ebbe47308ada",
    "return_structure_id": "f9a853434889b3f16788af3c829818d6d52ba7177ff318c2f7942a0453d5b7bf",
    "return_model_family": "HistGradientBoostingRegressor",
    "return_candidate": {
     "family": "tree",
     "preset": "T3"
    },
-   "return_artifact_sha256": "5812c3a3bd0eeb7dd88811f4669b92339c6fe245230a1bee19b355b3b752c6a6",
-   "path_calibration_data_sha256": "d276db175e1775c1030c50085b422b86066b90bb7c91bc67889bf0ad67a54c37",
-   "return_calibration_data_sha256": "e88e8d606b82ed257446efaa10d0b6b044f620ee8cb169de4a895691351c37fc"
+   "return_artifact_sha256": "ec8a51f0854ccec51cc47ec678f1c5c48874d3cda57f4a133eb833a7ba606479",
+   "path_calibration_data_sha256": "ef6901a3543f50e27583902aa118468e88f27e80ab1a06cffcfc4012031828fd",
+   "return_calibration_data_sha256": "b6deb7a9ce7c2bb6ac7701000b9f56bfe7f5697e0bfe35b3f6658c5e6610b678"
   },
   {
    "H": 4,
@@ -88,16 +87,16 @@
     "family": "tree",
     "preset": "T1"
    },
-   "path_artifact_sha256": "b5726e1368373fcde82efbd643a5a2037ecaa08e2b5630e3243f258d4a90f15b",
+   "path_artifact_sha256": "a8c0ce110dcdd2cfbe9c182d8f864fc5846e17f68be440021428a2c87d11c6d2",
    "return_structure_id": "f0f8992da5ee4706a1bf496255dd76892399ee6921bd8c5b1ae8179e25f5bd27",
    "return_model_family": "HistGradientBoostingRegressor",
    "return_candidate": {
     "family": "tree",
     "preset": "T3"
    },
-   "return_artifact_sha256": "e1c0c3c9c141497f317f8670102a844755f8593c6682b235db2233d18fc467c0",
-   "path_calibration_data_sha256": "69a8b3bd18172ffbfb0cee7383e1b9d8ff30bd19a5c7dee63ce66416861b8dba",
-   "return_calibration_data_sha256": "0c62d423da13cd7fdb29d8ef5680fe775fb96907df1edaecdbc5378338eb149e"
+   "return_artifact_sha256": "22e7ec944928aa7cba74150007d5b638c4a20c09079b80c8722a87dba9f6a8f1",
+   "path_calibration_data_sha256": "ed24866d2a67dc94c97cf1c49e8779fdbada135a006da3d8585ab46742f7cd1b",
+   "return_calibration_data_sha256": "030078555b4abe30287d12bf7230d928134cce984e4d681f287c081c717d1aca"
   },
   {
    "H": 6,
@@ -108,16 +107,16 @@
     "family": "linear",
     "lambda_global": 0.0001
    },
-   "path_artifact_sha256": "2002976b5dcf426fc66b28d6844100190f072729c7c286489cd7119b34895713",
+   "path_artifact_sha256": "8c511f7ccb4bee4eda246ef4deda1d21b498e1b8f7443c5beb4d7b4158155de2",
    "return_structure_id": "38b2b08f3244dd8db2ee0e5e5b14e2cdd86c7926fe2b9832459f5ddfce6d3397",
    "return_model_family": "HistGradientBoostingRegressor",
    "return_candidate": {
     "family": "tree",
     "preset": "T2"
    },
-   "return_artifact_sha256": "68956905fb03e15ed6c4d8f752cc055f94bf2f41dd3f78116fa71214a7348d5e",
-   "path_calibration_data_sha256": "3f68cd2e753f838002bd27a17203ef2af1672cfe60c6c77a2126e452427c6ed6",
-   "return_calibration_data_sha256": "a88e098f527f0a546acc3bdd159bb48fb86079302bb9e10da5a8fd8efc1d1b89"
+   "return_artifact_sha256": "a83625cb974f90f03e0be35c13851138f3457b4a011235d6f09f672fed1c84c3",
+   "path_calibration_data_sha256": "b49c71ebde082886fdbddabbf5b9c15c79f90075d9a93bff3c3df51389a0d654",
+   "return_calibration_data_sha256": "347975b3e6bd71cc52686e742a681700e7cdc5a5255235a4d13b254f5040eb72"
   },
   {
    "H": 6,
@@ -128,16 +127,16 @@
     "family": "tree",
     "preset": "T1"
    },
-   "path_artifact_sha256": "e6b613d93ce71091c54410c780a6c38ee4aa1db0327c67fedb16a7ec5cac8f0d",
+   "path_artifact_sha256": "146b3cfdf9e27f747fbe6bc9a5ef4c64fd2919ee7dc866d6c1f46f324fc75d18",
    "return_structure_id": "b644f973a61fbe964b73d817fd1fd6d0abb93eaf85e180fbd6c9c37c8ae133ae",
    "return_model_family": "HistGradientBoostingRegressor",
    "return_candidate": {
     "family": "tree",
     "preset": "T4"
    },
-   "return_artifact_sha256": "fa22cfcc03723f57f44dd499d0633f4d4331314f03e6c6e8290cb9f9252f51c3",
-   "path_calibration_data_sha256": "fe737c1c2b240b7b010296d4cb714bb05a6177195161b4eacc2de1e1a73df988",
-   "return_calibration_data_sha256": "acfb2445757bcc2b44ba4e1bd3883cee9ef609511ce78bfbacabaeccca1a8bff"
+   "return_artifact_sha256": "ce642f7e51b3e235e1f62873c5bf392e5be03876b15297c42653967adfa6d663",
+   "path_calibration_data_sha256": "cd7d1e5fd6a51cf507bbbdf273eb1a775688060a714d9e7ffb12d8e47ad2e0be",
+   "return_calibration_data_sha256": "aef8bce2c295dc439c2c0dd17a28654f9e6c7cfdda18b5463b6ee36830f84698"
   }
  ],
  "effective_time_ns": 1798156800000000000,
@@ -161,12 +160,12 @@
   "pack_valid": true
  },
  "model_pack": {
-  "file": "crypto_1d_2026_WIDE_TP_e3735a70cd0a8e7f8ded.pkl",
-  "file_sha256": "4f0214266677b0aa5d5e102aedb15f12d0d62ce20f75a0e985eeb3a5950d02cf",
-  "bytes": 8289284,
-  "pack_sha256": "e3735a70cd0a8e7f8deddbfdc20e082b07d1d0865edd500b893ce2392dd82ff8",
-  "model_content_sha256": "e3735a70cd0a8e7f8deddbfdc20e082b07d1d0865edd500b893ce2392dd82ff8",
-  "v1_pack_sha256": "81871d55d272ac5baade39d4296ef9cec7e17ed1dd5128bf8326b05e917b0eba",
+  "file": "crypto_1d_2026_WIDE_TP_401e91037b6558449e84.pkl",
+  "file_sha256": "592e0429b340b2e90fb44e1c80bda1c9c909bfdfc2f67d24697406a76edf91ec",
+  "bytes": 8290787,
+  "pack_sha256": "401e91037b6558449e846df05caecdaf5cb9e31a10be130f8c43fd1bb97b6876",
+  "model_content_sha256": "401e91037b6558449e846df05caecdaf5cb9e31a10be130f8c43fd1bb97b6876",
+  "v1_pack_sha256": "f41211f483a0354f3c8c38af17a82c7873d2daab7cef97078eea906658380c5b",
   "barrier_spec": {
    "id": "WIDE_TP",
    "k_tp": 1.5,
@@ -201,7 +200,7 @@
    "amihud_20"
   ],
   "feature_hash": "d078c3e343540b0e0cc44da587c2f290b11a98a740eb143d80dc479d9cae70f5",
-  "implementation_hash": "88ac608a8e5f2ac6bb68ed41a48c2c996af10703d3d7b8107213544b889fc056",
+  "implementation_hash": "7c2ff9491bc0b5ea6ebdc3c03e062d9abe1a7bfd9204cca361a98fb325b1e6db",
   "config_hash": "de4c4e24f4ed1da3b447d51c237feabf4d4459ba4167df7b3275f3f577349159",
   "input_hash": "57d0a4a7f413c1962ae96eb744ab8dcd17cb5e14469f9270a802f1eec0f5a34c",
   "calibration_sample_n": 24533,
@@ -212,11 +211,11 @@
    "inner_min_closed_trades": 34,
    "training_label_cutoff": "label_year < 2026",
    "calibration_label_cutoff": "label_year < 2026",
-   "inner_selection_seconds": 90.4,
-   "outer_fit_seconds": 39.8,
-   "retrain_total_seconds": 140.8,
+   "inner_selection_seconds": 75.76,
+   "outer_fit_seconds": 25.16,
+   "retrain_total_seconds": 114.19,
    "real_fit_count": 12,
-   "retrained_at_utc": "2026-12-26T01:54:16Z",
+   "retrained_at_utc": "2026-12-26T02:42:18Z",
    "refit_prediction_identical": true,
    "evidence_class": "development_exposed / research_only / accepted=false"
   }
@@ -808,7 +807,9 @@
       "n_symbols": 9,
       "cluster_ok": true,
       "block_ok": true,
-      "review_required": 0
+      "review_required": 0,
+      "conservative_estimable": true,
+      "reasons": []
      },
      "2_1": {
       "H": 2,
@@ -818,7 +819,9 @@
       "n_symbols": 10,
       "cluster_ok": true,
       "block_ok": true,
-      "review_required": 0
+      "review_required": 0,
+      "conservative_estimable": true,
+      "reasons": []
      },
      "4_-1": {
       "H": 4,
@@ -828,7 +831,9 @@
       "n_symbols": 8,
       "cluster_ok": true,
       "block_ok": true,
-      "review_required": 0
+      "review_required": 0,
+      "conservative_estimable": true,
+      "reasons": []
      },
      "4_1": {
       "H": 4,
@@ -838,7 +843,9 @@
       "n_symbols": 10,
       "cluster_ok": true,
       "block_ok": true,
-      "review_required": 0
+      "review_required": 0,
+      "conservative_estimable": true,
+      "reasons": []
      },
      "6_-1": {
       "H": 6,
@@ -848,7 +855,9 @@
       "n_symbols": 8,
       "cluster_ok": true,
       "block_ok": true,
-      "review_required": 0
+      "review_required": 0,
+      "conservative_estimable": true,
+      "reasons": []
      },
      "6_1": {
       "H": 6,
@@ -858,7 +867,9 @@
       "n_symbols": 10,
       "cluster_ok": true,
       "block_ok": true,
-      "review_required": 0
+      "review_required": 0,
+      "conservative_estimable": true,
+      "reasons": []
      }
     },
     "pack_valid": true,
@@ -866,9 +877,9 @@
     "selection_reason": null,
     "realized_closed_trades": 36,
     "model_pack": {
-     "file": "crypto_1d_2026_WIDE_TP_e3735a70cd0a8e7f8ded.pkl",
-     "sha256": "4f0214266677b0aa5d5e102aedb15f12d0d62ce20f75a0e985eeb3a5950d02cf",
-     "model_content_sha256": "e3735a70cd0a8e7f8deddbfdc20e082b07d1d0865edd500b893ce2392dd82ff8"
+     "file": "crypto_1d_2026_WIDE_TP_401e91037b6558449e84.pkl",
+     "sha256": "592e0429b340b2e90fb44e1c80bda1c9c909bfdfc2f67d24697406a76edf91ec",
+     "model_content_sha256": "401e91037b6558449e846df05caecdaf5cb9e31a10be130f8c43fd1bb97b6876"
     }
    }
   },
@@ -894,8 +905,8 @@
    "source": "crypto_1d_annual_base_report_data_v1",
    "policy_name": "D3_cand_p20_feature"
   },
-  "variables_content_sha256": "02d4dd4fcabb32b00c37131b175b6f6ae2e3f6ea967216395bf5aa21580199c9",
-  "variables_raw_sha256": "751c7499fa589a736c740c0e0579464fb40a226387e9b5ce7749e097630d5db0",
+  "variables_content_sha256": "0a59d2bc143a71ebe7ae18be6f34e0c59e4f835d3740532887e8e1fb8f3818e5",
+  "variables_raw_sha256": "750950100c80536b39170af248d1b4cd4c18caae03f252419aae098522aaae9a",
   "year_bases": {
    "2021": 54,
    "2022": 50,
@@ -990,5 +1001,5 @@
  "accepted": false,
  "shadow_confirmed": false,
  "api_whitelist": false,
- "manifest_sha256": "609af15e31637e54b4d9d1a11bdf71d4f51b99dcda5ba34424a8c1cc98addc55"
+ "manifest_sha256": "b9fbed383355f78d2f63cd9297dc28918e1ecdae2ad8b156050b7a403cd565e0"
 }

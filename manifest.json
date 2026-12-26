@@ -2,7 +2,7 @@
  "schema": "crypto_1d_annual_data_manifest_v1",
  "market": "crypto_1d",
  "latest": "2026-12-25",
- "updated_at": "2026-12-26T02:23:48Z",
+ "updated_at": "2026-12-26T02:55:42Z",
  "keep_days": 120,
  "days": [
   {
@@ -29,33 +29,32 @@
    "engine": "E7",
    "engine_version": "e7_annual_v1",
    "file": "daily/20261225.json",
-   "bytes": 46868,
-   "sha256": "157bc944ed5eb17a7eb2583b68e4e3c1ca98db4f1c102597d28cf383a639024b",
+   "bytes": 46933,
+   "sha256": "02584644b2c87d6b89393440b71a2eae179886787f29a096e0991701212d1e6e",
    "spec_id": "f9af2edc6564",
    "base_policy_id": "ca085682",
    "calc_version": 1,
    "rule_fingerprint": "02d73b74e01d",
-   "variables_sha256": "02d4dd4fcabb32b00c37131b175b6f6ae2e3f6ea967216395bf5aa21580199c9",
-   "model_pack_sha256": "e3735a70cd0a8e7f8deddbfdc20e082b07d1d0865edd500b893ce2392dd82ff8",
+   "variables_sha256": "0a59d2bc143a71ebe7ae18be6f34e0c59e4f835d3740532887e8e1fb8f3818e5",
+   "model_pack_sha256": "401e91037b6558449e846df05caecdaf5cb9e31a10be130f8c43fd1bb97b6876",
    "year_base_min_closed": 34,
    "year_base_barrier": "WIDE_TP",
    "n_symbols": 10,
    "n_actions": 0,
-   "published_at": "2026-12-26T02:23:48Z",
+   "published_at": "2026-12-26T02:55:42Z",
    "frozen_basis": {
     "schema": "e7_frozen_basis_binding_v1",
     "version": "v1",
     "basis_id": "e7-frozen-2026-wide_tp-v1",
-    "manifest_sha256": "609af15e31637e54b4d9d1a11bdf71d4f51b99dcda5ba34424a8c1cc98addc55",
-    "manifest_file_sha256": "fc43e687047bab9b8f7ca9e5c214075e4cf73fcffd9775d9e5723ca71a48ad4c",
+    "manifest_sha256": "b9fbed383355f78d2f63cd9297dc28918e1ecdae2ad8b156050b7a403cd565e0",
+    "manifest_file_sha256": "faad14e335c35d96433aa12fd4ad47b78358733e89d9ea6ecd28a06ecdd42570",
     "baseline_day": "2026-12-25",
     "effective": {
      "as_of_min": "2026-12-25",
-     "as_of_max_exclusive": "2027-01-01",
      "years": [
       2026
      ],
-     "rule": "仅当 as_of ∈ 生效年度且 as_of >= baseline_day 时按冻结基底做每日增量；缺失/损坏/越界一律显式失败，禁止回退或静默换包"
+     "rule": "as_of >= baseline_day 起持续沿用冻结基底做每日 1D 增量（不设到期日，不做跨年度处理/重新冻结，越过年度边界仍沿用现行基底）；缺失/损坏/早于基线一律显式失败，禁止回退或静默换包"
     },
     "rule_fingerprint": "02d73b74e01d",
     "year_bases": {
@@ -78,10 +77,10 @@
      "rho": 0.5
     },
     "model_pack": {
-     "file": "crypto_1d_2026_WIDE_TP_e3735a70cd0a8e7f8ded.pkl",
-     "file_sha256": "4f0214266677b0aa5d5e102aedb15f12d0d62ce20f75a0e985eeb3a5950d02cf",
-     "pack_sha256": "e3735a70cd0a8e7f8deddbfdc20e082b07d1d0865edd500b893ce2392dd82ff8",
-     "model_content_sha256": "e3735a70cd0a8e7f8deddbfdc20e082b07d1d0865edd500b893ce2392dd82ff8"
+     "file": "crypto_1d_2026_WIDE_TP_401e91037b6558449e84.pkl",
+     "file_sha256": "592e0429b340b2e90fb44e1c80bda1c9c909bfdfc2f67d24697406a76edf91ec",
+     "pack_sha256": "401e91037b6558449e846df05caecdaf5cb9e31a10be130f8c43fd1bb97b6876",
+     "model_content_sha256": "401e91037b6558449e846df05caecdaf5cb9e31a10be130f8c43fd1bb97b6876"
     },
     "exit_policy": {
      "holding_bars": [
