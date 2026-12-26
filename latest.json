@@ -1,22 +1,98 @@
 {
  "schema": "mainstream_v2_annual_pointer_v1",
  "market": "crypto_1d",
- "as_of": "2025-12-25",
+ "engine": "E7",
+ "engine_version": "e7_annual_v1",
+ "as_of": "2026-12-25",
  "spec_id": "f9af2edc6564",
  "base_policy_id": "ca085682",
  "calc_version": 1,
  "rule_fingerprint": "02d73b74e01d",
  "variables_sha256": "9fb3ca5e910e63674d504d1dcb571cd5f85f5d86ae96c3bcc36163fd1bc47fc9",
- "model_pack_sha256": "ac37e9cfa85df72cf5d48e8604577a59af13178356a1415bbc961b99a916d157",
+ "model_pack_sha256": "037b80b3eccf73aaf35aaabf2474d7d8c509e5c84c07e63345d3e2765ba8729d",
  "n_symbols": 10,
- "n_actions": 1,
- "file": "daily/20251225.json",
- "bytes": 42571,
- "sha256": "c1c3944c60a5c3e50d122ed15260c72607b2d9ba108a4010178e564f6ddfbee1",
- "published_at": "2025-12-25T23:00:00+00:00",
+ "n_actions": 0,
+ "file": "daily/20261225.json",
+ "bytes": 43527,
+ "sha256": "ec8773a07d01512c7bcb6719c4318b2c4d91072f91765eefb9bd3b34e5381513",
+ "published_at": "2026-12-26T00:19:30.187921+00:00",
  "development_exposed": true,
  "research_only": true,
  "accepted": false,
  "shadow_confirmed": false,
- "api_whitelist": false
+ "api_whitelist": false,
+ "e7": {
+  "engine": "E7",
+  "evidence": "development_exposed / research_only / accepted=false",
+  "exit_policy": {
+   "avoid_defaults": [
+    {
+     "id": "FIXED_BP_150_500",
+     "reason": "紧固定 bp 止损被日波动噪声反复扫损"
+    },
+    {
+     "id": "TRAIL_ONLY",
+     "reason": "纯追踪止损 n=6 中位 -144.2bp"
+    },
+    {
+     "id": "TIMESTOP_K2",
+     "reason": "第 2 根时间止损 n=6 中位 -116.4bp"
+    }
+   ],
+   "barrier_profiles": [
+    {
+     "id": "SIGMA_0.75_0.75",
+     "k_sl": 0.75,
+     "k_tp": 0.75
+    },
+    {
+     "id": "SIGMA_1.00_1.00",
+     "k_sl": 1.0,
+     "k_tp": 1.0
+    }
+   ],
+   "barrier_scale": "sigma_t_sqrt_n",
+   "default_barrier_id": "SIGMA_0.75_0.75",
+   "excluded_year_segments": [
+    2022,
+    2026
+   ],
+   "holding_bars_default": [
+    4,
+    6
+   ],
+   "horizon_max_bars": 6,
+   "horizon_min_bars": 4,
+   "max_loss_basis": "net_including_round_trip_cost",
+   "max_loss_fill": "intrabar_stop_or_gap_open_adverse_first",
+   "max_loss_pct": 5.0,
+   "max_loss_scope": "per_trade",
+   "movetp": {
+    "activate_sigma_sqrt_n": 1.0,
+    "id": "MOVETP_SQRTN_1.0_0.5",
+    "initial_stop_sigma_sqrt_n": 1.0,
+    "lock_profit": true,
+    "trail_sigma_sqrt_n": 0.5
+   },
+   "provenance": {
+    "accepted": false,
+    "development_exposed": true,
+    "evidence_class": "development_exposed",
+    "research_only": true,
+    "shadow_confirmed": false,
+    "source": "docs/机会捕获口径研究_20261225.html"
+   },
+   "sigma_basis": "log_return_std_60d",
+   "sigma_window": 60
+  },
+  "hard_stop_basis": "net_including_round_trip_cost",
+  "hard_stop_pct": 5.0,
+  "holding_bars": [
+   4,
+   6
+  ],
+  "label": "E7 加密 1D 年度基底",
+  "latest_exit_bars": 6,
+  "version": "e7_annual_v1"
+ }
 }

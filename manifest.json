@@ -1,8 +1,8 @@
 {
  "schema": "crypto_1d_annual_data_manifest_v1",
  "market": "crypto_1d",
- "latest": "2025-12-25",
- "updated_at": "2025-12-25T23:00:00Z",
+ "latest": "2026-12-25",
+ "updated_at": "2026-12-26T00:19:35Z",
  "keep_days": 120,
  "days": [
   {
@@ -22,11 +22,33 @@
    "n_symbols": 10,
    "n_actions": 1,
    "published_at": "2025-12-25T23:00:00Z"
+  },
+  {
+   "as_of": "2026-12-25",
+   "schema": "mainstream_v2_annual_daily_v1",
+   "engine": "E7",
+   "engine_version": "e7_annual_v1",
+   "file": "daily/20261225.json",
+   "bytes": 43527,
+   "sha256": "ec8773a07d01512c7bcb6719c4318b2c4d91072f91765eefb9bd3b34e5381513",
+   "spec_id": "f9af2edc6564",
+   "base_policy_id": "ca085682",
+   "calc_version": 1,
+   "rule_fingerprint": "02d73b74e01d",
+   "variables_sha256": "9fb3ca5e910e63674d504d1dcb571cd5f85f5d86ae96c3bcc36163fd1bc47fc9",
+   "model_pack_sha256": "037b80b3eccf73aaf35aaabf2474d7d8c509e5c84c07e63345d3e2765ba8729d",
+   "year_base_min_closed": 34,
+   "year_base_barrier": "WIDE_TP",
+   "n_symbols": 10,
+   "n_actions": 0,
+   "published_at": "2026-12-26T00:19:35Z"
   }
  ],
  "development_exposed": true,
  "research_only": true,
  "accepted": false,
  "shadow_confirmed": false,
- "api_whitelist": false
+ "api_whitelist": false,
+ "engine": "E7",
+ "engine_version": "e7_annual_v1"
 }

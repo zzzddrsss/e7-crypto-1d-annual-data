@@ -27,5 +27,7 @@
  "research_only": true,
  "accepted": false,
  "shadow_confirmed": false,
- "api_whitelist": false
+ "api_whitelist": false,
+ "engine": "E7",
+ "engine_version": "e7_annual_v1"
 }

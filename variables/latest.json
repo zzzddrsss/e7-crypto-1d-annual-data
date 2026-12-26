@@ -1,6 +1,8 @@
 {
  "schema": "mainstream_v2_annual_variables_pointer_v1",
  "market": "crypto_1d",
+ "engine": "E7",
+ "engine_version": "e7_annual_v1",
  "calc_version": 1,
  "rule_version": "annual_base_v1",
  "rule_fingerprint": "02d73b74e01d",
