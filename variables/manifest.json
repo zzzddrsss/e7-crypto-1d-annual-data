@@ -29,5 +29,8 @@
  "shadow_confirmed": false,
  "api_whitelist": false,
  "engine": "E7",
- "engine_version": "e7_annual_v1"
+ "engine_version": "e7_annual_v1",
+ "retention": "permanent",
+ "archive_repo": "zzzddrsss/json-data",
+ "archive_prefix": "e7-crypto-1d-annual-data"
 }

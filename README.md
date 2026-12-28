@@ -11,7 +11,9 @@ E7（加密 1D，`market=crypto_1d`）年度基底与每日增量的**只读研�
 - `daily/<YYYYMMDD>.json`：当日 E7 产物（`engine=E7` / `engine_version` / `as_of` /
   `data_cutoff` / `next_update_at` / `e7` 元信息、逐标的 `LONG/SHORT/FLAT`、
   年度基底、周期状态与离场口径）
-- `manifest.json`：近 120 天日产物索引（含 sha256），用于版本核对与回溯
+- `manifest.json`：历史日产物索引（含 sha256），用于版本核对与回溯（不再按天数裁剪）
+- 历史归档：旧日期日产物在每次发布后自动移入公开归档仓 `zzzddrsss/json-data`
+  （`e7-crypto-1d-annual-data/daily/<YYYYMMDD>.json`）永久保存；本仓 `daily/` 只保留最新一份
 - `daily/<YYYYMMDD>.json` 的 `dimensions` 块（维度契约 `crypto_1d_market_v2`）：
   `cs`（逐标的横截面维）/ `market`（E4 风格标量维）/ `own_ref`（逐标的自特征，
   `is_feature=true`）/ `caliber`（口径指纹，供端上白名单）；`rows[].action/side/H`
