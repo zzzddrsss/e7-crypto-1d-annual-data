@@ -6,24 +6,6 @@
  "keep_days": 120,
  "days": [
   {
-   "as_of": "2025-12-25",
-   "schema": "mainstream_v2_annual_daily_v1",
-   "file": "daily/20251225.json",
-   "bytes": 42571,
-   "sha256": "c1c3944c60a5c3e50d122ed15260c72607b2d9ba108a4010178e564f6ddfbee1",
-   "spec_id": "f9af2edc6564",
-   "base_policy_id": "ca085682",
-   "calc_version": 1,
-   "rule_fingerprint": "02d73b74e01d",
-   "variables_sha256": "9fb3ca5e910e63674d504d1dcb571cd5f85f5d86ae96c3bcc36163fd1bc47fc9",
-   "model_pack_sha256": "ac37e9cfa85df72cf5d48e8604577a59af13178356a1415bbc961b99a916d157",
-   "year_base_min_closed": 15,
-   "year_base_barrier": "BALANCED",
-   "n_symbols": 10,
-   "n_actions": 1,
-   "published_at": "2025-12-25T23:00:00Z"
-  },
-  {
    "as_of": "2026-12-25",
    "schema": "mainstream_v2_annual_daily_v1",
    "data_cutoff": "2026-12-26T00:00:00Z",
