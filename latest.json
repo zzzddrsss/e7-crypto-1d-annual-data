@@ -3,9 +3,9 @@
  "market": "crypto_1d",
  "engine": "E7",
  "engine_version": "e7_annual_v1",
- "as_of": "2026-12-27",
- "data_cutoff": "2026-12-28T00:00:00Z",
- "next_update_at": "2026-12-29T00:30:00Z",
+ "as_of": "2026-12-28",
+ "data_cutoff": "2026-12-29T00:00:00Z",
+ "next_update_at": "2026-12-30T00:30:00Z",
  "spec_id": "f9af2edc6564",
  "base_policy_id": "ca085682",
  "calc_version": 1,
@@ -14,10 +14,10 @@
  "model_pack_sha256": "401e91037b6558449e846df05caecdaf5cb9e31a10be130f8c43fd1bb97b6876",
  "n_symbols": 10,
  "n_actions": 0,
- "file": "daily/20261227.json",
- "bytes": 86062,
- "sha256": "3f1abe4867ec90747dcb4ee921f54f3fae37092490eb2702b8e0fbf1f4c387aa",
- "published_at": "2026-12-28T07:08:59.527910+00:00",
+ "file": "daily/20261228.json",
+ "bytes": 86030,
+ "sha256": "1e792d9f0d26952c5f178122e390ce5fe13891eacefaf819838e956278ba8934",
+ "published_at": "2026-12-29T07:31:00.757583+00:00",
  "development_exposed": true,
  "research_only": true,
  "accepted": false,
@@ -282,5 +282,5 @@
   "fingerprint": "231709f5885b3309",
   "version": "c1"
  },
- "pool_reference_snapshot_fp": "d57a6aae3ab48a00d6bbd320025c9a0f0cfe5d333cc0c8eb3471345af4770ac2"
+ "pool_reference_snapshot_fp": "50f9b8e047cf936aec9ef44ec2d1017d98657e050665e0dd30ba8e272adb0039"
 }
