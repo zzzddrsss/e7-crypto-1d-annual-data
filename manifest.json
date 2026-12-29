@@ -471,7 +471,9 @@
      "api_whitelist": false,
      "note": "冻结基底为开发期暴露研究口径；不宣称统计显著、不自动下单"
     }
-   }
+   },
+   "archived": true,
+   "archive_path": "e7-crypto-1d-annual-data/daily/20261227.json"
   },
   {
    "as_of": "2026-12-28",
