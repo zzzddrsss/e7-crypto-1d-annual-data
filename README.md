@@ -7,7 +7,7 @@ E7（加密 1D，`market=crypto_1d`）年度基底与每日增量的**只读研�
   `next_update_at` / `file` / `bytes` / `sha256` / `spec_id` / `base_policy_id` /
   `calc_version` / `rule_fingerprint` / `variables_sha256`；
   data_cutoff 与 E6 同语义：as_of 日线收盘时间 = as_of+1 天 00:00:00Z；
-  next_update_at = as_of+2 天 00:30:00Z，下一次 UTC 00:30 正式日更）
+  next_update_at = as_of+2 天 01:00:00Z，下一次 UTC 01:00（北京 09:00）正式日更）
 - `daily/<YYYYMMDD>.json`：当日 E7 产物（`engine=E7` / `engine_version` / `as_of` /
   `data_cutoff` / `next_update_at` / `e7` 元信息、逐标的 `LONG/SHORT/FLAT`、
   年度基底、周期状态与离场口径）
