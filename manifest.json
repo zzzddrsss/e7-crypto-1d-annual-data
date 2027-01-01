@@ -2,7 +2,7 @@
  "schema": "crypto_1d_annual_data_manifest_v1",
  "market": "crypto_1d",
  "latest": "2026-12-31",
- "updated_at": "2027-01-01T07:47:23Z",
+ "updated_at": "2027-01-01T14:42:18Z",
  "days": [
   {
    "as_of": "2025-12-25",
@@ -929,12 +929,12 @@
    "as_of": "2026-12-31",
    "schema": "mainstream_v2_annual_daily_v1",
    "data_cutoff": "2027-01-01T00:00:00Z",
-   "next_update_at": "2027-01-02T01:00:00Z",
+   "next_update_at": "2027-01-02T00:05:00Z",
    "engine": "E7",
    "engine_version": "e7_annual_v1",
    "file": "daily/20261231.json",
    "bytes": 86096,
-   "sha256": "09200f8d8cb4363397a7e09bdacce3f45625358d01ae797593ecc86daaa7362e",
+   "sha256": "9a505a9d13fcf0611220d8b6ddf430c0526a1e27a9693d7c49b35a1115e81a84",
    "spec_id": "f9af2edc6564",
    "base_policy_id": "ca085682",
    "calc_version": 1,
@@ -951,7 +951,7 @@
     "version": "c1"
    },
    "pool_reference_snapshot_fp": "fea57a1bf3bbaa7f73be66a70bd6a54c907e2f97f7af06dcd76b259c63f221f6",
-   "published_at": "2027-01-01T07:47:23Z",
+   "published_at": "2027-01-01T14:42:18Z",
    "frozen_basis": {
     "schema": "e7_frozen_basis_binding_v1",
     "version": "v1",
